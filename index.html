@@ -29,8 +29,11 @@ section{padding:55px 0}.section-title{text-align:center;color:var(--navy);font-s
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.person{background:#fff;border:1px solid #e5eaf2;border-radius:16px;overflow:hidden;box-shadow:0 8px 25px #10264b0b}.person img{width:100%;height:310px;object-fit:cover;object-position:center 25%;display:block;background:#e8edf4}.person-body{padding:18px}.person h3{margin:0;color:var(--navy);font-size:19px}.role{color:var(--blue);font-weight:bold;font-size:13px}.person p{font-size:13px;margin:10px 0}.person ul{padding-right:20px;margin:8px 0;font-size:13px}.person details{margin-top:12px}.person summary{cursor:pointer;color:var(--blue);font-weight:bold;font-size:13px}
 .subheading{color:var(--navy);margin:35px 0 18px;border-right:4px solid var(--yellow);padding-right:12px}
 .contact{text-align:center}.phone{font-size:25px;color:var(--blue);font-weight:bold;direction:ltr;display:inline-block}
+.match{background:#fff;border:1px solid #e5eaf2;border-radius:16px;padding:18px;margin:22px auto;max-width:1050px;box-shadow:0 8px 25px #10264b0b}
+.match h3{color:var(--navy);margin:0 0 8px}.match p{margin:8px 0}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.gallery a{display:block}.gallery img{width:100%;height:230px;object-fit:cover;border-radius:10px;background:#e8edf4;display:block}.caption{font-size:12px;color:var(--muted);margin-top:5px}
 footer{background:#091a34;color:#d7e2f2;padding:28px 0;text-align:center;font-size:13px}.footgrid{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;align-items:center}.footlogo{width:58px;height:58px;object-fit:contain;background:#fff;border-radius:50%;padding:3px}.footlinks{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}.footlinks a{color:#fff}.footlinks a:hover{color:var(--yellow)}
-@media(max-width:780px){.hero-inner{grid-template-columns:1fr;padding:36px 0}.hero-logo{min-height:190px}.cards,.people{grid-template-columns:1fr}.person img{height:360px}.head{padding:9px 0}nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}nav a{flex:none}.section-title{font-size:23px}section{padding:42px 0}}
+@media(max-width:780px){.hero-inner{grid-template-columns:1fr;padding:36px 0}.hero-logo{min-height:190px}.cards,.people{grid-template-columns:1fr}.person img{height:360px}.gallery{grid-template-columns:1fr 1fr}.gallery img{height:190px}.head{padding:9px 0}nav{flex-wrap:nowrap;overflow-x:auto;padding-bottom:5px}nav a{flex:none}.section-title{font-size:23px}section{padding:42px 0}}
+@media(max-width:430px){.gallery{grid-template-columns:1fr}.gallery img{height:auto;max-height:340px;object-fit:contain;background:#f0f2f6}}
 </style>
 </head>
 <body>
@@ -46,7 +49,6 @@ footer{background:#091a34;color:#d7e2f2;padding:28px 0;text-align:center;font-si
 <p>آکادمی ورزشی ۱۰۱ نی‌ریز؛ جایگاهی برای اسطوره‌ها و رشد جوانان باانگیزه شهرمان نی‌ریز.</p>
 <div class="actions"><a class="btn primary" href="#history">آشنایی با تاریخچه باشگاه</a><a class="btn secondary" href="#registration">ثبت‌نام و ارتباط با ما</a></div>
 </div><div class="hero-logo"><img src="logo-101.png" alt="نشان اصلی باشگاه"></div></div></section>
-
 <section id="history"><div class="wrap"><h2 class="section-title">میراثی از سال ۱۳۶۹</h2><p class="lead">روایت آغاز و ادامه مسیر باشگاه بسکتبال ۱۰۱ نی‌ریز.</p>
 <div class="panel"><strong>تأسیس در سال ۱۳۶۹</strong>
 <p>سال ۱۳۶۹، در هیاهوی ورزش، جوانانی بودند که عاشقانه بسکتبال را دوست داشتند. شاید اگر زمین آسفالت محوطه استادیوم شهدای نی‌ریز هنوز زنده بود، خیلی خوب آن روزها را به یاد داشت.</p>
@@ -55,21 +57,17 @@ footer{background:#091a34;color:#d7e2f2;padding:28px 0;text-align:center;font-si
 <p>۱۰۱ معنای روزهایی است که وحید آزادی، حمید آزادی، محمد جلالی، حسین مختارزاده، محمد خیراتی، حسن بابکان، علیرضا توحیدی و رضا امین‌پور و دیگر اسطوره‌ها لباس این تیم را به تن داشتند؛ روزهایی که با این لباس برای نی‌ریز می‌جنگیدند.</p>
 <p>این قصه، شروع داستانی بود که به لطف پروردگار تا به امروز ادامه دارد.</p>
 <p style="text-align:center;color:var(--blue);font-weight:900;font-size:20px">برای نی‌ریز، برای بسکتبال.</p></div></div></section>
-
 <section id="sports" style="background:#fff"><div class="wrap"><h2 class="section-title">رشته‌های ورزشی ۱۰۱</h2><p class="lead">دو رشته ورزشی باشگاه در دو بخش مستقل معرفی می‌شوند.</p><div class="cards">
 <article class="card branch"><div style="font-size:28px">🏀</div><h3>بسکتبال ۱۰۱</h3><p>معرفی آکادمی و فعالیت‌های بسکتبال باشگاه.</p></article>
 <article class="card branch"><div style="font-size:28px">🏐</div><h3>والیبال ۱۰۱</h3><p>معرفی فعالیت‌ها و برنامه‌های والیبال باشگاه.</p></article>
 </div></div></section>
-
 <section class="dark" id="registration"><div class="wrap"><h2 class="section-title">ثبت‌نام و عضویت</h2><p class="lead">برای ثبت‌نام و کسب اطلاعات بیشتر، با شماره زیر تماس بگیرید یا در پیام‌رسان ایتا به ما پیام دهید.</p>
-<div class="panel" style="text-align:center"><a class="phone" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a><p><strong>آیدی ایتا: @neyriz101basketball</strong></p><p>ماه اول مهمون مایی؛ بیا تمرین کن، شوت بزن، دوست داشتی ادامه بده.</p></div></div></section>
-
+<div class="panel" style="text-align:center"><a class="phone" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a><p>آیدی ایتا: <bdi dir="ltr">@neyriz101basketball</bdi></p><p><a href="https://www.instagram.com/neyriz101basketball/" target="_blank" rel="noopener">صفحه رسمی اینستاگرام باشگاه</a></p><p>ماه اول مهمون مایی؛ بیا تمرین کن، شوت بزن، دوست داشتی ادامه بده.</p></div></div></section>
 <section id="family"><div class="wrap"><h2 class="section-title">خانواده ۱۰۱ | میراث نسل‌ها</h2><p class="lead">پیشکسوتان و چهره‌های اثرگذار در تاریخ باشگاه.</p><div class="people">
 <article class="person"><img src="assets/manager.png" alt="محمد مهدی کاوه پیشقدم"><div class="person-body"><h3>محمد مهدی کاوه پیشقدم</h3><div class="role">مدیر و بنیان‌گذار باشگاه ۱۰۱ نی‌ریز</div><p>از بنیان‌گذاران مسیر ۱۰۱ و از چهره‌های اصلی شکل‌گیری باشگاه.</p></div></article>
 <article class="person"><img src="assets/vahid-azadi.png" alt="وحید آزادی"><div class="person-body"><h3>وحید آزادی</h3><div class="role">اسطوره بی‌مانند بسکتبال ایران</div><p>ایشان یکی از سه ضلع اصلی تأسیس باشگاه بسکتبال ۱۰۱ بودند. همواره از ایشان به‌عنوان بهترین بسکتبالیست شهرستان نی‌ریز یاد می‌شود.</p><p>سبک خاص و تأثیرگذار او در بسکتبال، به همراه پرتاب‌های سه‌امتیازی همیشگی و امتیازآورش، در خاطر جامعه بسکتبال ایران ماندگار است.</p><details><summary>ادامه زندگی‌نامه</summary><p>دعوت به اردوی تیم ملی و بازی در تیم ذوب‌آهن در آن زمان، از افتخاراتی است که آقای آزادی برای ورزش نی‌ریز و باشگاه ۱۰۱ کسب کردند.</p><p>ایشان نه‌تنها در عرصه بازی، بلکه در عرصه مربیگری هم حرف‌های بسیاری برای گفتن داشتند.</p><p>ما افتخار می‌کنیم که تا به امروز از حمایت‌های معنوی این شخصیت بزرگ بسکتبال بهره‌مند هستیم.</p></details></div></article>
 <article class="person"><img src="assets/reza-aminpour.png" alt="زنده‌یاد محمدرضا امین‌پور"><div class="person-body"><h3>زنده‌یاد محمدرضا امین‌پور</h3><div class="role">از بنیان‌گذاران باشگاه ۱۰۱</div><p>ایشان در سال ۱۳۵۶ متولد شد. او ضلع دیگری از بنیان‌گذاران باشگاه بسکتبال ۱۰۱ بود.</p><p>ایشان علاوه بر بازی زیبا و حرفه‌ای برای تیم ۱۰۱، برای اولین بار تصمیم گرفت تا در باشگاه، برای رشد بچه‌های کوچک بستری فراهم کند.</p><details><summary>ادامه زندگی‌نامه</summary><p>او بی‌هیچ چشم‌داشتی برای بسکتبال نی‌ریز می‌جنگید؛ برای کودکان نی‌ریزی.</p><p>نزدیک به ۲۰۰ بازیکن را در رده‌های پایه گرد هم آورد، استعدادیابی کرد و مربیگری آن‌ها را بر عهده گرفت. به نوعی، بسکتبال امروز نی‌ریز را می‌توان نتیجه زحمات بی‌چشم‌داشت او دانست.</p><p>سرانجام این مرد خوش‌خنده بسکتبال، در ۲ شهریور ۱۳۸۲ چشم از جهان فرو بست و بر قلب خانواده ۱۰۱ و جامعه ورزش نی‌ریز زخم عمیقی گذاشت.</p><p>ما همواره به یاد او و زحماتش برای بسکتبال هستیم؛ کسی که بدون هیچ توقعی، هیچ چشم‌داشتی و هیچ هزینه‌ای، خود را وقف بسکتبال و آینده جوانان نی‌ریز کرد.</p><p>روحش قرین رحمت خدای بزرگ.</p></details></div></article>
 </div></div></section>
-
 <section id="team" style="background:#fff"><div class="wrap"><h2 class="section-title">اعضا و کادر فنی ۱۰۱</h2><p class="lead">معرفی مدیر، اعضای هیئت‌مدیره و مربیان باشگاه.</p>
 <h3 class="subheading">مدیریت باشگاه</h3><div class="people">
 <article class="person"><img src="assets/manager.png" alt="محمد مهدی کاوه پیشقدم"><div class="person-body"><h3>محمد مهدی کاوه پیشقدم</h3><div class="role">مدیر و بنیان‌گذار</div><details><summary>مشاهده سوابق</summary><ul>
@@ -82,20 +80,46 @@ footer{background:#091a34;color:#d7e2f2;padding:28px 0;text-align:center;font-si
 <h3 class="subheading">مربیان</h3><div class="people">
 <article class="person"><img src="assets/mohammad-amin-sharifi.png" alt="محمد امین شریفی"><div class="person-body"><h3>محمد امین شریفی</h3><div class="role">مربی</div></div></article>
 <article class="person"><img src="assets/iman-sharifi.png" alt="ایمان شریفی"><div class="person-body"><h3>ایمان شریفی</h3><div class="role">مربی</div></div></article>
-</div>
-<p class="notice" style="margin-top:20px">سوابق تکمیلی افراد پس از دریافت و تأیید اطلاعات، به پروفایل‌ها افزوده می‌شود.</p>
+</div><p class="notice" style="margin-top:20px">سوابق تکمیلی افراد پس از دریافت و تأیید اطلاعات، به پروفایل‌ها افزوده می‌شود.</p>
 </div></section>
-
-<section id="contact"><div class="wrap contact"><h2 class="section-title">ارتباط با باشگاه</h2><p class="lead">هدف ما بسکتبال و درخشش نام نی‌ریز بر سکوی افتخار است. با توکل به خدا در این راه پایدار خواهیم بود.</p><a class="phone" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a><p>آیدی ایتا و اینستاگرام: <bdi dir="ltr">@neyriz101basketball</bdi></p><p><a class="btn primary" href="https://eitaa.com/Neyriz101basketballclub" target="_blank" rel="noopener">کانال رسمی باشگاه در ایتا</a></p></div></section>
-
+<section id="contact"><div class="wrap contact"><h2 class="section-title">ارتباط با باشگاه</h2><p class="lead">هدف ما بسکتبال و درخشش نام نی‌ریز بر سکوی افتخار است. با توکل به خدا در این راه پایدار خواهیم بود.</p><a class="phone" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a><p>آیدی ایتا و اینستاگرام: <bdi dir="ltr">@neyriz101basketball</bdi></p><p><a class="btn primary" href="https://www.instagram.com/neyriz101basketball/" target="_blank" rel="noopener">ورود به صفحه اینستاگرام</a> <a class="btn primary" href="https://eitaa.com/Neyriz101basketballclub" target="_blank" rel="noopener">کانال رسمی باشگاه در ایتا</a></p></div></section>
 <section id="about" style="background:#fff"><div class="wrap"><h2 class="section-title">درباره ما</h2><p class="lead">آکادمی ورزشی ۱۰۱ نی‌ریز، با پیشینه‌ای از سال ۱۳۶۹.</p><div class="panel">آکادمی ورزشی ۱۰۱ نی‌ریز؛ جایگاهی برای اسطوره‌ها و رشد جوانان باانگیزه شهرمان نی‌ریز.</div></div></section>
-<section id="matches"><div class="wrap"><h2 class="section-title">آرشیو مسابقات ۱۰۱</h2><p class="lead">بایگانی مسابقات رسمی و دوستانه باشگاه.</p><div class="panel">محتوای آرشیو مسابقات با اطلاعات و تصاویر واقعی و تأییدشده تکمیل خواهد شد.</div></div></section>
+<section id="matches"><div class="wrap"><h2 class="section-title">آرشیو مسابقات ۱۰۱</h2><p class="lead">تصاویر و خاطرات مستند مسابقات و نسل‌های مختلف بسکتبال ۱۰۱.</p>
+<article class="match"><h3>مسابقه تیم بسکتبال ۱۰۱ نی‌ریز با تیم هیئت بسکتبال فسا</h3><span class="pill">سال ۱۳۷۲</span>
+<p><b>بازیکنان نی‌ریز با لباس آبی، از راست:</b> محمد خیراتی، علیرضا علیزاده، محمد سروی، حسین مختارزاده، افشین صمدی.</p>
+<p><b>مربی:</b> علیرضا جوکار &nbsp; <b>سرپرست:</b> محمد مهدی کاوه پیشقدم</p>
+<p><b>بازیکنان فسا با لباس زرد، از راست:</b> محمد خالق‌زاده، کاووس کشاورزی، فرشاد کشاورزی، شهرام فیروزی، زنده‌یاد یوسف نادری.</p>
+<p><b>داوران:</b> داور اول ناشناس، کیانوش کشاورزی.</p>
+<p><b>عکس دونفره همین مسابقه، از راست:</b> شهرام فیروزی (بازیکن تیم فسا) و علیرضا علیزاده (بازیکن تیم ۱۰۱ نی‌ریز).</p>
+<div class="gallery">
+<a href="archive/1372-fasa-match-team.webp" target="_blank"><img src="archive/1372-fasa-match-team.webp" alt="تیم‌های ۱۰۱ نی‌ریز و هیئت بسکتبال فسا در سال ۱۳۷۲"><div class="caption">عکس تیمی دو تیم</div></a>
+<a href="archive/1372-fasa-match-team-detail.webp" target="_blank"><img src="archive/1372-fasa-match-team-detail.webp" alt="نمای نزدیک‌تر عکس تیمی مسابقه فسا"><div class="caption">نمای نزدیک‌تر عکس تیمی</div></a>
+<a href="archive/1372-fasa-match-players.png" target="_blank"><img src="archive/1372-fasa-match-players.png" alt="شهرام فیروزی و علیرضا علیزاده"><div class="caption">شهرام فیروزی و علیرضا علیزاده</div></a>
+</div></article>
+<article class="match"><h3>تصاویر تیم ۱۰۱ در سال ۱۳۷۱</h3><span class="pill">سال ۱۳۷۱</span>
+<p><b>بازیکنان ایستاده، از راست:</b> افشین صمدی، محمدعلی کاوه پیشقدم، علیرضا علیزاده، وحید آزادی، حسن بابکان.</p>
+<div class="gallery">
+<a href="archive/1371-team-full.png" target="_blank"><img src="archive/1371-team-full.png" alt="عکس کامل پنج بازیکن تیم ۱۰۱ در سال ۱۳۷۱"><div class="caption">عکس کامل تیم</div></a>
+<a href="archive/1371-team-detail.webp" target="_blank"><img src="archive/1371-team-detail.webp" alt="نمای نزدیک بازیکنان تیم ۱۰۱ در سال ۱۳۷۱"><div class="caption">نمای نزدیک بازیکنان</div></a>
+</div></article>
+<article class="match"><h3>تصاویر مسابقه و حضور تیم ۱۰۱</h3><span class="pill">سال ۱۳۷۲</span>
+<p>مجموعه‌ای از تصاویر قدیمی مسابقه؛ جزئیات نام تیم مقابل و اسامی افراد در این مجموعه هنوز ثبت نشده است.</p>
+<div class="gallery">
+<a href="archive/1372-event-players-a.webp" target="_blank"><img src="archive/1372-event-players-a.webp" alt="بازیکنان در عکس قدیمی مسابقه"><div class="caption">تصویر بازیکنان</div></a>
+<a href="archive/1372-event-players-b.webp" target="_blank"><img src="archive/1372-event-players-b.webp" alt="بازیکنان در عکس قدیمی مسابقه"><div class="caption">تصویر بازیکنان</div></a>
+<a href="archive/1372-event-game-01.webp" target="_blank"><img src="archive/1372-event-game-01.webp" alt="لحظه‌ای از جریان مسابقه"><div class="caption">لحظه‌ای از مسابقه</div></a>
+<a href="archive/1372-event-game-02.webp" target="_blank"><img src="archive/1372-event-game-02.webp" alt="لحظه‌ای از جریان مسابقه"><div class="caption">لحظه‌ای از مسابقه</div></a>
+<a href="archive/1372-event-game-03.webp" target="_blank"><img src="archive/1372-event-game-03.webp" alt="لحظه‌ای از جریان مسابقه"><div class="caption">لحظه‌ای از مسابقه</div></a>
+<a href="archive/1372-event-game-04.webp" target="_blank"><img src="archive/1372-event-game-04.webp" alt="لحظه‌ای از جریان مسابقه"><div class="caption">لحظه‌ای از مسابقه</div></a>
+</div></article>
+<article class="match"><h3>تصویر سفر تیم برای حضور در مسابقه</h3><span class="pill">سال ۱۳۷۲</span><div class="gallery" style="grid-template-columns:minmax(0,1fr)"><a href="archive/1372-travel.webp" target="_blank"><img src="archive/1372-travel.webp" alt="اعضای تیم در مسیر سفر به مسابقه"><div class="caption">اعضای تیم در مسیر سفر</div></a></div></article>
+</div></section>
 <section id="honors" style="background:#fff"><div class="wrap"><h2 class="section-title">افتخارات باشگاه ۱۰۱</h2><p class="lead">ثبت افتخارات و دستاوردهای باشگاه.</p><div class="panel">این بخش برای نمایش افتخارات تأییدشده باشگاه در نظر گرفته شده است.</div></div></section>
 <section id="neyriz"><div class="wrap"><h2 class="section-title">نی‌ریز ما</h2><p class="lead">پیوند ۱۰۱ با شهرمان؛ نی‌ریز.</p><div class="panel">۱۰۱ بخشی از خاطره و آینده ورزش نی‌ریز است؛ شهری که نام و افتخارش را با هم بر سکوی افتخار می‌بریم.</div></div></section>
 </main>
 <footer><div class="wrap footgrid">
 <img class="footlogo" src="logo-101.png" alt="لوگوی ۱۰۱">
-<div><p><a class="phone" style="color:#fff;font-size:18px" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a></p><p>اینستاگرام و ایتا: <bdi dir="ltr">@neyriz101basketball</bdi></p><p><a href="https://eitaa.com/Neyriz101basketballclub" target="_blank" rel="noopener">کانال رسمی ایتا</a></p></div>
+<div><p><a class="phone" style="color:#fff;font-size:18px" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a></p><p>اینستاگرام و ایتا: <a href="https://www.instagram.com/neyriz101basketball/" target="_blank" rel="noopener"><bdi dir="ltr">@neyriz101basketball</bdi></a></p><p><a href="https://eitaa.com/Neyriz101basketballclub" target="_blank" rel="noopener">کانال رسمی ایتا</a></p><p style="color:#f6d64a">دارای مجوز رسمی فعالیت از وزارت ورزش و جوانان جمهوری اسلامی ایران</p></div>
 <div class="footlinks"><a href="#home">صفحه اصلی</a><a href="#history">تاریخچه</a><a href="#family">خانواده ۱۰۱</a><a href="#team">اعضا و کادر فنی</a><a href="#contact">ارتباط</a><a href="#matches">آرشیو مسابقات</a></div>
 </div></footer>
 </body></html>
