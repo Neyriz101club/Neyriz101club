@@ -160,4 +160,20 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const playerCaption = 'بازیکنان ۱۰۱ نی‌ریز – سال ۱۳۷۲<br>از راست: افشین صمدی، علیرضا علیزاده، وحید آزادی، حمید آزادی، حسن بابکان';
+
+  document.querySelectorAll('#matches a[href="1372-event-players-a.archive.webp"], #matches a[href="1372-event-players-b.archive.webp"]').forEach(function(link) {
+    const caption = link.querySelector(".caption");
+    if (caption) caption.innerHTML = playerCaption;
+  });
+
+  const travel = document.querySelector('#matches a[href="1372-travel.archive.webp"] .caption');
+  if (travel) {
+    travel.innerHTML = 'اعضای تیم در مسیر سفر – سال ۱۳۷۲<br>ردیف عقب، از راست: حسین مختارزاده، محمدرضا حقیقی، محمد خیراتی، افشین صمدی<br>ردیف جلو، از راست: محمد سروی، علیرضا جوکار، محمدمهدی کاوه پیشقدم، علیرضا علیزاده';
+  }
+});
+</script>
 </body></html>
