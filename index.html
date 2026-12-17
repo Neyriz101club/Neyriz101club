@@ -176,4 +176,55 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 </script>
+  
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  function showNames(link, html) {
+    if (!link) return;
+
+    const img = link.querySelector("img");
+    if (!img) return;
+
+    const oldCaption = link.querySelector(".caption");
+    if (oldCaption) oldCaption.remove();
+
+    let names = link.querySelector(".archive-names");
+    if (!names) {
+      names = document.createElement("p");
+      names.className = "archive-names";
+    }
+
+    names.innerHTML = html;
+    names.style.cssText =
+      "font-weight:700;color:#172b4d;font-size:1.1rem;line-height:2;text-align:right;margin:0 0 14px;";
+    link.insertBefore(names, img);
+  }
+
+  const players = 'بازیکنان ۱۰۱ نی‌ریز – سال ۱۳۷۲<br>از راست: افشین صمدی، علیرضا علیزاده، وحید آزادی، حمید آزادی، حسن بابکان';
+
+  showNames(
+    document.querySelector('#matches a[href="1372-event-players-a.archive.webp"]'),
+    players
+  );
+
+  showNames(
+    document.querySelector('#matches a[href="1372-event-players-b.archive.webp"]'),
+    players
+  );
+
+  const travel = 'اعضای تیم در مسیر سفر – سال ۱۳۷۲<br>ردیف عقب، از راست: حسین مختارزاده، محمدرضا حقیقی، محمد خیراتی، افشین صمدی<br>ردیف جلو، از راست: محمد سروی، علیرضا جوکار، محمدمهدی کاوه پیشقدم، علیرضا علیزاده';
+
+  showNames(
+    document.querySelector('#matches a[href="1372-travel.archive.webp"]'),
+    travel
+  );
+
+  document.querySelectorAll("#matches p").forEach(function(p) {
+    if (p.textContent.includes("جزئیات نام تیم مقابل") ||
+        p.textContent.includes("مجموعه‌ای از تصاویر قدیمی مسابقه")) {
+      p.remove();
+    }
+  });
+});
+</script>
 </body></html>
