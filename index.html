@@ -122,4 +122,42 @@ footer{background:#091a34;color:#d7e2f2;padding:28px 0;text-align:center;font-si
 <div><p><a class="phone" style="color:#fff;font-size:18px" href="tel:09905992413">۰۹۹۰۵۹۹۲۴۱۳</a></p><p>اینستاگرام و ایتا: <a href="https://www.instagram.com/neyriz101basketball/" target="_blank" rel="noopener"><bdi dir="ltr">@neyriz101basketball</bdi></a></p><p><a href="https://eitaa.com/Neyriz101basketballclub" target="_blank" rel="noopener">کانال رسمی ایتا</a></p><p style="color:#f6d64a">دارای مجوز رسمی فعالیت از وزارت ورزش و جوانان جمهوری اسلامی ایران</p></div>
 <div class="footlinks"><a href="#home">صفحه اصلی</a><a href="#history">تاریخچه</a><a href="#family">خانواده ۱۰۱</a><a href="#team">اعضا و کادر فنی</a><a href="#contact">ارتباط</a><a href="#matches">آرشیو مسابقات</a></div>
 </div></footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  ["family", "team", "matches"].forEach(function(id) {
+    const section = document.getElementById(id);
+    if (!section) return;
+
+    const heading = section.querySelector(".section-title");
+    const content = section.querySelector(".wrap");
+
+    if (!heading || !content) return;
+
+    const inner = document.createElement("div");
+    Array.from(content.children).forEach(function(child) {
+      if (child !== heading && !child.classList.contains("lead")) {
+        inner.appendChild(child);
+      }
+    });
+
+    const lead = content.querySelector(".lead");
+    if (lead) inner.prepend(lead);
+
+    inner.hidden = true;
+    heading.style.cursor = "pointer";
+    heading.setAttribute("role", "button");
+    heading.setAttribute("tabindex", "0");
+    heading.setAttribute("aria-expanded", "false");
+    heading.append("  ＋");
+
+    heading.addEventListener("click", function() {
+      inner.hidden = !inner.hidden;
+      heading.setAttribute("aria-expanded", String(!inner.hidden));
+      heading.lastChild.textContent = inner.hidden ? "  ＋" : "  −";
+    });
+
+    heading.after(inner);
+  });
+});
+</script>
 </body></html>
