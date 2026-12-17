@@ -196,11 +196,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
     names.innerHTML = html;
     names.style.cssText =
-      "font-weight:700;color:#172b4d;font-size:1.1rem;line-height:2;text-align:right;margin:0 0 14px;";
+      "font-weight:400;color:inherit;font-size:inherit;line-height:2;text-align:right;margin:0 0 14px;";
     link.insertBefore(names, img);
   }
 
-  const players = 'بازیکنان ۱۰۱ نی‌ریز – سال ۱۳۷۲<br>از راست: افشین صمدی، علیرضا علیزاده، وحید آزادی، حمید آزادی، حسن بابکان';
+  const players = '<strong>بازیکنان ۱۰۱ نی‌ریز – سال ۱۳۷۲</strong><br><strong>از راست:</strong> افشین صمدی، علیرضا علیزاده، وحید آزادی، حمید آزادی، حسن بابکان';
 
   showNames(
     document.querySelector('#matches a[href="1372-event-players-a.archive.webp"]'),
@@ -212,7 +212,7 @@ document.addEventListener("DOMContentLoaded", function () {
     players
   );
 
-  const travel = 'اعضای تیم در مسیر سفر – سال ۱۳۷۲<br>ردیف عقب، از راست: حسین مختارزاده، محمدرضا حقیقی، محمد خیراتی، افشین صمدی<br>ردیف جلو، از راست: محمد سروی، علیرضا جوکار، محمدمهدی کاوه پیشقدم، علیرضا علیزاده';
+  const travel = '<strong>اعضای تیم در مسیر سفر – سال ۱۳۷۲</strong><br><strong>ردیف عقب، از راست:</strong> حسین مختارزاده، محمدرضا حقیقی، محمد خیراتی، افشین صمدی<br><strong>ردیف جلو، از راست:</strong> محمد سروی، علیرضا جوکار، محمدمهدی کاوه پیشقدم، علیرضا علیزاده';
 
   showNames(
     document.querySelector('#matches a[href="1372-travel.archive.webp"]'),
